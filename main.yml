@@ -1,0 +1,8 @@
+---
+- name: Defense against attacks
+  hosts: all
+  become: yes
+
+  roles:
+    - Defense
+    - ConnectionControl

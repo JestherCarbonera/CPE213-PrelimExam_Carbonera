@@ -1,0 +1,15 @@
+---
+fail2ban_dependecies:
+  - fail2ban
+
+fail2ban_services:
+  - name: sshd
+    port: sshd
+    maxretry: 5
+    bantime: -1
+  - name: nginx-http-auth
+    filter: nginx-http-auth
+    port: http,https
+    logpath: /var/log/nginx/access.log
+
+    
